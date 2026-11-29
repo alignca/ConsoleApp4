@@ -59,18 +59,78 @@
 
 
 
-            for (int i = 0; i < 21; i++)
-            {
-                for (int j = 0; j < 21; j++)
-                {
-                    if ((i + j == 10) || (j - i == 10))
-                        Console.Write("*");
-                    else
-                        Console.Write(" ");
-                }
-                Console.WriteLine();
+            //for (int i = 0; i < 21; i++)
+            //{
+            //    for (int j = 0; j < 21; j++)
+            //    {
+            //        if ((i + j == 10) || (j - i == 10))
+            //            Console.Write("*");
+            //        else
+            //            Console.Write(" ");
+            //    }
+            //    Console.WriteLine();
 
-            }
+
+            //-------------------------------------------------------------------------------
+
+
+            //int[,] matris = new int [2, 2];
+            //int sum = 0;
+
+            //for (int i = 0; i < matris.GetLength(0); i++)
+            //{
+            //    for (int j = 0; j < matris.GetLength(1); j++)
+            //    {
+            //        Console.Write($"matris[{i},{j}]=");
+            //        matris[i, j] = int.Parse(Console.ReadLine());
+
+            //        if (i == j)
+            //        {
+            //            sum += matris[i, j];
+            //        }
+            //    }
+
+            //}
+
+            //Console.WriteLine();
+
+            //for (int i = 0; i < matris.GetLength(0); i++)
+            //{
+            //    for (int j = 0; j < matris.GetLength(1); j++)
+            //    {
+            //        Console.Write(matris[i, j] + " ");
+            //    }
+
+            //    Console.WriteLine();
+            //}
+
+            //Console.WriteLine();
+            //Console.WriteLine(sum);
+
+            //-------------------------------------------------------------------------------------
+
+
+            //int[] matris = [12, 4, 17, 25, 99];
+
+            //int[] newmat = new int[matris.Length];
+
+            //for (int i = 0; i < matris.Length; i++)
+            //{
+            //    newmat[i] = matris[i] * matris[i];
+            //}
+
+            //for (int i = 0; i < newmat.Length; i++)
+            //{
+            //    Console.WriteLine(newmat[i]);
+            //}
+
+            //----------------------------------------------------------------------------------
+
+
+
+
+
+
 
         }
     }
